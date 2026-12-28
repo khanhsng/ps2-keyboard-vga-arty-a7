@@ -46,4 +46,4 @@ Trong lần mô phỏng 85 ms, testbench kiểm tra chu kỳ HSYNC và VSYNC, tr
 
 Trên bo thực tế, nhân vật cúi khi giữ **S**, nhảy tại chỗ khi nhấn **W** và nhảy sang phải khi nhấn **W + D**.
 
-Video kết quả thực nghiệm: https://drive.google.com/drive/u/0/folders/1EIJEJI1HEh1ypMoFKQp2d3USlkhV50N_
+Video kết quả thực nghiệm: https://drive.google.com/drive/folders/1EIJEJI1HEh1ypMoFKQp2d3USlkhV50N_?usp=drive_link
